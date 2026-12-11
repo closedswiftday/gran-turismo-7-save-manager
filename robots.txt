@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://closedswiftday.github.io/gran-turismo-7-save-manager/sitemap.xml
